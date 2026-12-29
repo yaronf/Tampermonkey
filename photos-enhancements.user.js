@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Google Photos Enhancements
-// @namespace    local.google-photos.shortcuts
-// @version      2.0.3
+// @namespace    https://github.com/yaronf/Tampermonkey
+// @version      2.0.4
 // @description  Alt+Shift+P settings, Delete to trash, V or Ctrl+Alt preview, S or * toggle favorites in single-photo view.
 // @match        https://photos.google.com/*
 // @run-at       document-start
