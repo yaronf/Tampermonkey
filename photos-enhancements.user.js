@@ -1,14 +1,17 @@
 // ==UserScript==
 // @name         Google Photos Enhancements
 // @namespace    https://github.com/yaronf/Tampermonkey
-// @version      2.0.4
+// @version      2.0.5
 // @description  Alt+Shift+P settings, Delete to trash, V or Ctrl+Alt preview, S or * toggle favorites in single-photo view.
+// @license      MIT
 // @match        https://photos.google.com/*
 // @run-at       document-start
 // @noframes
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @updateURL    https://raw.githubusercontent.com/yaronf/Tampermonkey/main/photos-enhancements.user.js
+// @downloadURL  https://raw.githubusercontent.com/yaronf/Tampermonkey/main/photos-enhancements.user.js
 // ==/UserScript==
 
 (() => {
